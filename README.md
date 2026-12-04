@@ -76,3 +76,10 @@ Local institutional validation is required.
 
 Pulkit Pal
 
+
+## Live Demo
+
+[Launch EduGuard AI](https://eduguard-ai-pulkit.streamlit.app)
+
+The application is deployed on Streamlit Community Cloud.
+
